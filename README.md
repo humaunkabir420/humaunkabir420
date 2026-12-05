@@ -41,7 +41,7 @@ Currently expanding my knowledge in Data Analysis, Machine Learning, and AI.
 
 <div align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=humaunkabir420&theme=tokyo-night&hide_border=true&area=true&bg_color=0D1117"
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=humaunkabir420&theme=tokyo-night&hide_border=true&area=true&bg_color=0D1117"
     width="49%"
     alt="GitHub contribution activity"
   />
